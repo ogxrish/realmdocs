@@ -21,7 +21,7 @@ OG Bank securely transferred all of the remaining supply of $OGC — **700,000,0
 3. **Pay the reserve fee** per allocation, per the [Difficulty Curve](../physics/difficulty.md) — and reserve as many times per Epoch as you have unallocated locked $OGG.
 4. **The second-largest slot wins.** At Epoch's end, the slot holding the **2nd largest** amount of allocated $OGG distributes the entire Epoch reward — **274,000,000 $OGC** — to its allocators, proportional to each one's contribution.
 
-> **When does an Epoch end?** The clock turns at 00:00 UTC, but the Reserve's Epoch is *sealed* by the first **New Epoch** crank sent after that moment — by any player. Until that crank lands, the room stays open and a late allocation still counts in the closing Epoch. **The crank is a lever, not a chore:** crank at the stroke of the hour and the round is yours to close; let it wait, and the window stays open for whoever moves last.
+> **When does a Reserve Epoch end?** The Realm's Epoch turns at 00:00 UTC every day, whatever anyone does. The Reserve's own Epoch is different: it cannot end before 00:00 UTC, but it does not end by itself. It closes when a player opens the next one — after the hour, the Reserve's button reads **Vote in New Epoch**, and the first press opens the new Epoch and closes the old. That press allocates nothing; your allocation is a second, separate transaction. Until someone presses it, the old Epoch stays open and a late allocation still counts in it — so a Reserve Epoch can run minutes or days. **Opening is a lever, not a chore:** open at the stroke of the hour and the round is yours to close; let it wait, and it stays open for whoever moves last.
 5. **Claim within 10 Epochs.** Unclaimed $OGC returns to the Reserve.
 
 {% hint style="warning" %}
@@ -44,7 +44,7 @@ The 100-Epoch lock is the Reserve's covenant: Gold committed is Gold proven. Loc
 
 ### Difficulty
 
-Reserve fees follow the Realm's one [difficulty law](../physics/difficulty.md): each new reserver in the Epoch pays a little more than the last, resetting every Epoch at 00:00 UTC — early reservers pay the least. Fee token status: SOL live; $OGC path **UNDER REPAIR** — see [Onchain Status](../canon/onchain-status.md).
+Reserve fees follow the Realm's one [difficulty law](../physics/difficulty.md): each new reserver in the Epoch pays a little more than the last, resetting when each new Reserve Epoch is opened — early reservers pay the least. Fee token status: SOL live; $OGC path **UNDER REPAIR** — see [Onchain Status](../canon/onchain-status.md).
 
 ## Replenishing the Reserve
 
