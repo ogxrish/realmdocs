@@ -20,7 +20,7 @@ The Face was unveiled at **UEC 731** (July 5, 2026). It is not a brochure: every
 | 🪞 **The Mirror** | [/mirror](https://ogrealm.com/mirror) | Paste any Solana wallet — no connection, no signing — and read your standing as the Realm sees it |
 | 🪪 **The Board** | [/board](https://ogrealm.com/board) | The ranked directory of every soul — Citizens, Houses, Sovereign, Infra |
 | 📜 **The Saga** | [/saga](https://ogrealm.com/saga) | The chronicle: ⚡ [the Wire](https://ogrealm.com/saga/wire) (live), 🕯 [the Beacon](https://ogrealm.com/saga/beacon), 📜 [the History](https://ogrealm.com/saga/history) |
-| 🪂 **The Airdrop** | [/airdrop](https://ogrealm.com/airdrop) | The fourth game — the Alchemy, counted down in Epochs |
+| 🪂 **The Airdrop** | [/airdrop](https://ogrealm.com/airdrop) | The fourth game — the Alchemy's permanent record: the forty-six, then and now |
 | 🗼 **The Watchtower** | [/status](https://ogrealm.com/status) | Realm status — every public system, verified against the chain |
 | 🤖 **The Agent's Gate** | [/agents](https://ogrealm.com/agents) | Keyless JSON APIs, `llms.txt`, and the Realm MCP for Agents (see [The Agent's Gate](agents-gate.md)) |
 
@@ -48,7 +48,7 @@ The Face was unveiled at **UEC 731** (July 5, 2026). It is not a brochure: every
 
 The Realm is still being built — tokens are still emitted, and new games are still introduced.
 
-* 🪂 **The [Alchemy Airdrop](../era-2/alchemy-airdrop.md)** — the OG Airdrop game's first act, UEC 904 (December 25, 2026).
+* 🪂 **The [Alchemy Airdrop](../era-2/alchemy-airdrop.md)** — the OG Airdrop game's first act, complete: UEC 904 (December 25, 2026).
 * 🌑 **More, in the Lab's shadow** — additional games and extensions are forged out of sight, and revealed in time. *Specific details will be revealed as they are decreed; the patient watch the chain.*
 
 {% hint style="success" %}

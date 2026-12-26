@@ -10,7 +10,7 @@ description: The dark science of the Realm
 
 $OGA is the dark science of the Realm — one million units of transformation. It is the token of [OG Lab](../../power/og-lab.md), the shadow institution that received 70% of its supply on the second day of the Realm's existence and has worked it quietly ever since.
 
-Alchemy is the token of what comes next: the **[Alchemy Airdrop](../../era-2/alchemy-airdrop.md)** — UEC 904 — will distribute a substantial portion of the $OGA supply to the citizens the Realm has known best and longest.
+Alchemy is the token the Realm gave to its own: the **[Alchemy Airdrop](../../era-2/alchemy-airdrop.md)** — UEC 904 — sent half of the $OGA supply to the 46 Citizens the Realm had known best and longest.
 
 ## Physics
 
@@ -24,7 +24,7 @@ Alchemy is the token of what comes next: the **[Alchemy Airdrop](../../era-2/alc
 
 ## In Motion
 
-$OGA moves through the hands of the Lab and the [OG Airdrop](../../era-2/alchemy-airdrop.md) game it seeded. 20% is locked forever in its two [Realm Pool](../liquidity-pools/realm-pools.md) bonds; the open float on the market is **small — and counted**. Those who read supplies closely will notice how few Nobles the float can crown.
+$OGA moved through the hands of the Lab and the [OG Airdrop](../../era-2/alchemy-airdrop.md) game it seeded, and since UEC 904 half of it rests with Citizens. 20% is locked forever in its two [Realm Pool](../liquidity-pools/realm-pools.md) bonds and the Lab keeps 30%. Those who read supplies closely will notice how few Nobles the supply can ever crown: one hundred.
 
 ## Sworn Class
 

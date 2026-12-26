@@ -12,8 +12,9 @@ New games are still being introduced, and tokens are still being emitted. Era II
 | --- | --- | --- |
 | ~~731~~ | ~~2026-07-05~~ | ✅ **The Realm turned 2 — and the Face was unveiled** ([ogrealm.com](https://ogrealm.com)) |
 | ~~—~~ | ~~before UEC 904~~ | ✅ **Self-lookup** — every OG may read their standing in the [Mirror](https://ogrealm.com/mirror) |
-| — | approaching UEC 904 | **The challenge window** — the record may be contested; the chain arbitrates |
-| **904** | **2026-12-25** | 🪂 [**The Alchemy Airdrop**](alchemy-airdrop.md) — the fourth game, in a single act |
+| ~~—~~ | ~~approaching UEC 904~~ | ✅ **The challenge window** — the record stood open to contest; the chain arbitrated |
+| ~~904~~ | ~~2026-12-25~~ | ✅ 🪂 [**The Alchemy Airdrop**](alchemy-airdrop.md) — the fourth game: 500,000 $OGA sent to 46 Citizens in a single day |
+| — | to be announced | 👑 **The fifth game** — it will crown Kings and release 40% of the [$OGM](../physics/tokens/ogm.md) |
 | 1399 | 2028-05-03 | Era II closes |
 
 ## The Standing Work
@@ -33,4 +34,4 @@ Fortunes are being accumulated both in plain sight and in the shadows. The board
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06) · horizon reckoned · UEC 816 (2026-09-28)*
+*✓ Verified by the Mad OG · UEC 702 (2026-06-06) · horizon reckoned · UEC 905 (2026-12-26)*

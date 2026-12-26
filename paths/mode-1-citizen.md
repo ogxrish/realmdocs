@@ -13,7 +13,7 @@ Cross the [Citizenship](../society/citizenship.md) floor — 100M $OGC liquid �
 ## Why Passive Is Still a Position
 
 * **Holding aligns you with the Realm.** The value of your bag is tied to the performance of the whole — every miner, reserver, bidder, and builder works the same waters your Coin floats on.
-* **The record builds itself.** The [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904) judges citizens by gameboard and history. A citizen who merely held — but held early and unbroken — is still a citizen the Realm has known long.
+* **The record builds itself.** The [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904) judged citizens by gameboard and history. A citizen who merely held — but held early and unbroken — was still a citizen the Realm had known long, and was paid for it. The next judgment will read the same record.
 * **The floor is a class with physics.** $OGC's supply still releases from the Reserve every Epoch for years; the commons widen by design. Early floors are cheaper floors.
 
 ## The Citizen's Few Decisions

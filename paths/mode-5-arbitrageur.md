@@ -30,9 +30,9 @@ The engines feed each other, and a position can travel the whole circuit: mine G
 ## Threshold & Horizon Plays
 
 * **Quota races** — every [Class gate](../society/classes.md) is a finish line with countable runners; approaching wallets are forced buyers
-* **The Noble float** — ~1% of $OGA crowns a Noble, the float is small and counted, and UEC 904 mints up to 50 new seats in a day. The race is won before the gun.
+* **The Noble float** — ~1% of $OGA crowns a Noble, and at UEC 904 the Alchemy raised fourteen in a day. A seat is kept only by holding; the Court is counted live.
 * **Seat deflation** — every $OGF burn retires Degen seats forever; scarcity has a schedule
-* **Era horizons** — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) judges history; history is accumulated *before* events, not at them
+* **Era horizons** — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) judged history; history is accumulated *before* events, not at them. The fifth game is the next
 
 {% hint style="danger" %}
 Hard mode's only warning: everything here is visible to everyone else too. The Realm's power is great — we have seen Kings become Fools, and Fools become Kings.

@@ -17,7 +17,7 @@ Six tokens, one geometric ladder, eighteen regulated pools, three outer-world an
 * **Emission pressure** — the Mine pays miners daily; the Reserve pays 274M $OGC daily; the Lottery floods $OGF in growing waves. Sellers of emissions are structural; their cadence is public.
 * **Repurchase bids** — Game fees buy $OGG, $OGC, $OGF back from the market on visible wallets ([watch them](../games/repurchase-programs.md)).
 * **Threshold demand** — every [Class quota](../society/classes.md) is a standing buy-wall in waiting: a wallet approaching a gate must finish the climb.
-* **Event horizons** — UEC 904 approaches, and the [$OGA float](../physics/tokens/oga.md) is small and counted. Era II has more such dates ahead.
+* **Event horizons** — UEC 904 has passed: the Alchemy sent half the [$OGA supply](../physics/tokens/oga.md) to 46 Citizens in a day. The next named horizon is the fifth game, which will crown Kings and release 40% of the $OGM — date to be announced.
 
 ## The Trader's Edge in the Realm
 

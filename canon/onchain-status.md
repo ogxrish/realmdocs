@@ -14,7 +14,7 @@ The Realm's living dashboard. Every figure on this page is read from the chain a
 | 🛕 Mine Epoch | 880 *(UEC − 25)* |
 | 🏛️ Reserve Epoch | 767 *(UEC − 138)* |
 | 🎰 Lottery Epoch | 406 *(UEC − 499)* |
-| Next horizon | 🪂 UEC 904 — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (-1 Epochs away) |
+| Next horizon | 👑 The fifth game — it will crown Kings and release 40% of the $OGM; date to be announced (the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) fell at UEC 904) |
 
 ## The Living Face
 

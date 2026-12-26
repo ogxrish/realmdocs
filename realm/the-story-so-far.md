@@ -46,7 +46,7 @@ With the same words, the Creation Era was sealed, and the next era began.
 
 > *Epoch 700 begins the next.*
 
-Era II has not been named. It holds, among other things, the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) — UEC 904, December 25, 2026 — when the Realm will judge its own gameboard and history, and reward those it has known best and longest.
+Era II has not been named. It has already held the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) — UEC 904, December 25, 2026 — when the Realm judged its own gameboard and history, and sent 500,000 $OGA to the 46 Citizens it had known best and longest. Its next named horizon is the fifth game, which will crown Kings.
 
 ## The Realm Proves Itself — UEC 703–719
 

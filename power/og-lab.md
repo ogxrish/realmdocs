@@ -20,7 +20,7 @@ The Lab does not explain itself. But the chain records what it does:
 
 * **It built the [Sanctioned Pools](../physics/liquidity-pools/sanctioned-pools.md)** — unannounced — giving every Realm token a direct path to native SOL liquidity, in V1 and again in V2
 * **It buys.** In December 2024 the Lab market-purchased 5% of the entire $OGG supply in the open — and it has accumulated since ([proof](../realm/timeline.md))
-* **It seeded the entire [OG Airdrop](../era-2/alchemy-airdrop.md)** — the whole of the Airdrop's endowment (500,000 $OGA, **50% of the supply**) was supplied from the Lab's own vaults, in preparation for the Alchemy Airdrop at UEC 904
+* **It seeded the entire [OG Airdrop](../era-2/alchemy-airdrop.md)** — the whole of the Airdrop's endowment (500,000 $OGA, **50% of the supply**) was supplied from the Lab's own vaults, and sent to 46 Citizens at the Alchemy Airdrop, UEC 904
 
 ## The 30% Floor
 

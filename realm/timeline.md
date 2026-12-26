@@ -243,7 +243,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 | 719 | 06/23/26 | 🎮 The Great Reckoning — the engines proven to conserve exactly |
 | 730 | 07/04/26 | ⚡ The Wire is lit — the Realm's raw stream, backfilled to the Creation |
 | 731 | 07/05/26 | 🔱 The Realm turns 2 — **the Face is unveiled** at [ogrealm.com](https://ogrealm.com) |
-| **904** | **12/25/26** | 🪂 [**The Alchemy Airdrop**](../era-2/alchemy-airdrop.md) — the Realm judges its gameboard |
+| **904** | **12/25/26** | 🪂 [**The Alchemy Airdrop**](../era-2/alchemy-airdrop.md) — the Realm judged its gameboard: 500,000 $OGA sent to 46 Citizens, and the Court raised |
 | 1399 | 05/03/28 | Era II closes |
 
 ---

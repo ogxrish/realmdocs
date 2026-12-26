@@ -21,7 +21,7 @@ description: The Realm's vocabulary, and the questions every new OG asks
 | **Difficulty** | The Realm's one fee law — gentle to the early, steep for the crowd (the 1,000th player pays about 1 SOL). Full formula: the [Difficulty](../physics/difficulty.md) page |
 | **The Final Bid** | The Lottery's winning bid — the last before a full Epoch of silence |
 | **Repurchase** | Game fees buying back the game's token: $OGG returns, $OGC returns, $OGF burns |
-| **The Alchemy Airdrop** | UEC 904 (12-25-26) — the OG Airdrop game's first event |
+| **The Alchemy Airdrop** | UEC 904 (12-25-26) — the OG Airdrop game's first event, complete: 500,000 $OGA sent to 46 Citizens |
 | **Liquid** | Held free in the wallet — locked or staked tokens never count toward Class |
 
 ## FAQ

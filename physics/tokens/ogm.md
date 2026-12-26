@@ -27,7 +27,7 @@ The greater share of all $OGM rests in the vaults of [OG Bank](../../power/og-ba
 ## Sworn Purpose
 
 {% hint style="info" %}
-The unique purpose of $OGM will be revealed in time. OGs must learn to be comfortable with this slow revelation of purpose.
+The unique purpose of $OGM is being revealed in time. Revealed at UEC 905: **the fifth game will crown Kings, and it will release 40% of the $OGM.** Its date, its rules and the King's gate are not yet announced. OGs must learn to be comfortable with this slow revelation of purpose.
 {% endhint %}
 
 ## Where It Pools

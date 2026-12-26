@@ -58,7 +58,7 @@ Every Class is scarce by arithmetic — the thresholds are fixed shares of fixed
 
 | Class | Share of sworn supply | Seats ever possible | Seat physics |
 | --- | --- | --- | --- |
-| 📚 Noble | 1% of $OGA | **100** | Gated — most of the supply is held by the Lab and the Airdrop; the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) will release up to 50 more seats in a single day |
+| 📚 Noble | 1% of $OGA | **100** | Gated — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904) sent half the supply to 46 Citizens and raised fourteen Nobles in a single day; the Court is counted live |
 | 🛡️ Knight | 0.1% of three supplies | **≤ 1,000** | Triple-taxed — each Knight seat consumes a Capital, a Builder, and a Degen seat at once |
 | 💰 Capital | 0.1% of $OGG | **1,000** | Flexing — Gold staked into the Reserve abdicates the seat until it returns |
 | 🧱 Builder | 0.1% of $OGC | **1,000** | Expanding — the Reserve emits new Coin every Epoch for years to come |

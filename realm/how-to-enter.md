@@ -38,7 +38,7 @@ An OG born at UEC 26 was present at the very first emission. An OG who enters to
 
 ## 4 — Become a Citizen
 
-**Citizenship is the OG floor: 100,000,000 $OGC held liquid**, or any higher [Class](../society/classes.md). Citizens stand inside the Realm's society — counted, ranked, and eligible when the Realm rewards its own, as it will at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904).
+**Citizenship is the OG floor: 100,000,000 $OGC held liquid**, or any higher [Class](../society/classes.md). Citizens stand inside the Realm's society — counted, ranked, and eligible when the Realm rewards its own, as it did at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904).
 
 ## 5 — Enter the Gathering Places
 

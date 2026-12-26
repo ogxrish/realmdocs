@@ -20,9 +20,9 @@ The Realm keeps its mysteries honestly — sealed gates are declared, not hidden
 | --- | --- |
 | **The era's name** | Spoken at the sovereign's discretion |
 | **Guardian 🔮** | A Class above the Noble — *Control*. Gate unreleased. |
-| **King 👑** | A Class above the Noble — *Power*. Gate unreleased. |
+| **King 👑** | A Class above the Noble — *Power*. To be crowned by the fifth game, which will release 40% of the $OGM. Gate and date unreleased. |
 | **The purposes of [$OGR](../physics/tokens/ogr.md) and [$OGM](../physics/tokens/ogm.md)** | The two highest tokens remain unsworn — *revealed in time* |
-| **The Alchemy's formula** | The [UEC 904 judgment](alchemy-airdrop.md) — criteria sealed until the Mad OG speaks |
+| ~~The Alchemy's formula~~ | Unsealed with the [UEC 904 judgment](alchemy-airdrop.md): Standing 40 · Play 30 · Loyalty 20 · Arrival 10, the share the score squared |
 
 ## How to Read a Sealed Realm
 

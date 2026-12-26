@@ -21,7 +21,7 @@ That is the whole license. No permission, no application, no registry. The Realm
 
 ## Why the Realm Wants You
 
-Every tool deepens the Realm's surface; every side market is new flow across its pools; every agent is a tireless new player. Builders have already shipped bots, dashboards, and infrastructure the community now leans on — and building is itself visible history on the chain, the kind the Realm [judges kindly](../era-2/alchemy-airdrop.md).
+Every tool deepens the Realm's surface; every side market is new flow across its pools; every agent is a tireless new player. Builders have already shipped bots, dashboards, and infrastructure the community now leans on — and building is itself visible history on the chain, the kind the Realm [judged kindly](../era-2/alchemy-airdrop.md), and will again.
 
 {% hint style="success" %}
 Start at the [Agent's Gate](../canon/agents-gate.md): the registry, the status feeds, the MCP endpoint. The Realm hands every builder the same keys.
