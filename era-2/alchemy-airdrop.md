@@ -26,7 +26,7 @@ The Realm judged **its own gameboard and history** — not a snapshot, not a scr
 
 | Weighed | Points | What it read |
 | --- | --- | --- |
-| **Standing** | 40 | Every Epoch held in a Class, weighted by the Class (OG 1 · Degen, Builder, Capital 2 · Knight 6 · Noble 9) |
+| **Standing** | 40 | Every Epoch held in a Class, weighted by the Class: an Epoch as an OG counted once; as a Degen, Builder or Capital, twice; as a Knight, six times; as a Noble, nine times |
 | **Play** | 30 | The Epochs played at the Mine, the Reserve and the Lottery |
 | **Loyalty** | 20 | The value held and locked in the Realm across the last ninety Epochs |
 | **Arrival** | 10 | How early the wallet first touched the Realm (its [Birth Epoch](../realm/how-to-enter.md)) |
