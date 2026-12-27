@@ -9,7 +9,7 @@ It is advised to learn the game, and watch, before entering. Mode 0 is that advi
 ## What a Watcher Does
 
 * **Reads the chain.** Every engine, wallet, and pool in the [Verified Registry](../canon/verified-registry.md) is one click from its full history. The Realm has no private books.
-* **Reads the board.** The Face's [Oracle](https://ogrealm.com/oracle) carries the live worth, engines, and society, refreshed every half hour from Solana; the [Onchain Status](../canon/onchain-status.md) page carries the Book's snapshot.
+* **Reads the board.** The Face's [Oracle](https://ogrealm.com/oracle) carries the live worth, engines, and society, refreshed every half hour from Solana; the [Onchain Status](../canon/onchain-status.md) page says where each living figure stands.
 * **Reads the Wire.** Every dig, lock, bid, and trade, cried live from the chain — on [Telegram](https://t.me/ogrealm) and the [Face](https://ogrealm.com/saga/wire).
 * **Looks into the Mirror.** Any wallet's standing, [read without connecting](https://ogrealm.com/mirror) — including the Watcher's own, the day it first touches the Realm.
 * **Reads the story.** [The Story So Far](../realm/the-story-so-far.md) and the [Timeline](../realm/timeline.md) hold the sealed history of the Creation Era — every claim proven.
