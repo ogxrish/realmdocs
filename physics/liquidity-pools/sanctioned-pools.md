@@ -2,7 +2,7 @@
 description: 5 of the Realm tokens are liquidity boosted to blockchain native $SOL.
 ---
 
-# 🌊 Sanctioned Pools
+# Sanctioned Pools
 
 ## Established by OG Lab
 
@@ -52,4 +52,4 @@ This liquidity is not permanent and can be removed by OG Lab at any time.
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

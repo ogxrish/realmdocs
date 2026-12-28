@@ -2,7 +2,7 @@
 description: Protector of the Realm of OGs
 ---
 
-# 🏦 OG Bank
+# OG Bank
 
 ## Established by Mad OG
 
@@ -18,10 +18,10 @@ The Bank did not scatter the supply. It held each token's endowment in trust, an
 
 | Endowment | Share | To | When |
 | --- | --- | --- | --- |
-| 600M $OGG | 60% | 🛕 [OG Mine](../games/og-mine.md) | UEC 21–27 (July 2024) |
-| 700B $OGC | 70% | 🏛️ [OG Reserve](../games/og-reserve.md) | UEC 137–139 (November 2024) |
-| 800T $OGF | 80% | 🎰 [OG Lottery](../games/og-lottery.md) | UEC 244 (2025-03-05) |
-| 800K $OGA | 80% | 🕋 [OG Lab](og-lab.md) | UEC 2 (700K) + 2026-05 (100K) |
+| 600M $OGG | 60% | [OG Mine](../games/og-mine.md) | Day 21–27 (July 2024) |
+| 700B $OGC | 70% | [OG Reserve](../games/og-reserve.md) | Day 137–139 (November 2024) |
+| 800T $OGF | 80% | [OG Lottery](../games/og-lottery.md) | Day 244 (2025-03-05) |
+| 800K $OGA | 80% | [OG Lab](og-lab.md) | Day 2 (700K) + 2026-05 (100K) |
 
 What the Bank retains, it retains deliberately: **70% of all $OGM, 10% of $OGG, and 10% of $OGF** rest in its vaults to this day — the strategic reserves of the Realm.
 
@@ -35,9 +35,9 @@ Ordained as the Protector of the Realm's value, it became the Bank's duty to ove
 
 ## Source of Income
 
-The Bank's locked principal can never be removed — **but its fee income is not locked.** Fees earned by the Realm and Eternal Pools accrue to OG Bank and are claimable at any time. To this day, the Bank has never claimed them. They are its primary source of income, and the Realm expects the Bank to draw upon them in some way, at some time of its choosing.
+The Bank's locked principal can never be removed — **but its fee income is not locked.** Fees collected by the Realm and Eternal Pools accrue to OG Bank and are claimable at any time. To this day, the Bank has never claimed them. They are its primary source of income, and the Realm expects the Bank to draw upon them in some way, at some time of its choosing.
 
-Since the token balances of these pools represent the core flow of value across the Realm and are so large relative to the overall supply, volume in the Realm translates directly to fee revenue for OG Bank. OGs who pool alongside the Bank earn that same fee flow on their own positions — atop a foundation that can never be pulled out from under them.
+Since the token balances of these pools represent the core flow of value across the Realm and are so large relative to the overall supply, volume in the Realm translates directly to fee revenue for OG Bank. OGs who pool alongside the Bank receive that same fee flow on their own positions — atop a foundation that can never be pulled out from under them.
 
 ## Creation of OG Reserve
 
@@ -48,9 +48,9 @@ OG Bank created [OG Reserve](../games/og-reserve.md) to allow for the emergence 
 | Item | Value |
 | --- | --- |
 | Wallet | `3KwjFWksVTuSGbxreu6p5UuMedZU3TMQn9hL34DiSWgB` (ogbank.sol) — [Solscan](https://solscan.io/account/3KwjFWksVTuSGbxreu6p5UuMedZU3TMQn9hL34DiSWgB) |
-| Born | UEC 2 (2024-07-06) |
+| Born | Day 2 (2024-07-06) |
 | Every endowment & bond | linked in the [Timeline](../realm/timeline.md) |
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

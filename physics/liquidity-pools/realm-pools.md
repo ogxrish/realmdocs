@@ -2,7 +2,7 @@
 description: All 6 Realm tokens are permanently and equally bonded to each other.
 ---
 
-# 🏰 Realm Pools
+# Realm Pools
 
 ## Established by OG Bank
 
@@ -44,4 +44,4 @@ The Bank's liquidity in these pools can never be removed.
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

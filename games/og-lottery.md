@@ -2,7 +2,7 @@
 description: Gamemaster of the Realm of OGs
 ---
 
-# 🎰 OG Lottery
+# OG Lottery
 
 ## Established by OG Bank
 
@@ -16,7 +16,7 @@ OG Bank securely transferred nearly all of the remaining supply of $OGF — an e
 
 ## The First Age and the Rebirth
 
-The Lottery first opened its doors in September 2025 and ran its First Age. On **November 17, 2025**, it was rebooted with bug fixes onto its own sovereign program — and that program, born at **UEC 500**, is the canonical Lottery that runs today. Its entire history since rebirth is proven onchain: in the Creation Era it ran **9 pools and drew 869 bids**, distributing over **14.5T $OGF** to its winners.
+The Lottery first opened its doors in September 2025 and ran its First Age. On **November 17, 2025**, it was rebooted with bug fixes onto its own sovereign program — and that program, born at **Day 500**, is the canonical Lottery that runs today. Its entire history since rebirth is proven onchain: in the Creation Era it ran **9 pools and drew 869 bids**, distributing over **14.5T $OGF** to its winners.
 
 *A note for astute prize-pool watchers: during the reset, the first post-reboot Epoch emitted 100,000 $OGF rather than the designed 1B. After the first post-reset pool was awarded on 12/22, this hiccup became immaterial to future pools.*
 
@@ -55,7 +55,7 @@ Lottery fees follow the Realm's one [difficulty law](../physics/difficulty.md): 
 
 In stark contrast to the Mine and Reserve, repurchased $OGF is **burned**, not returned.
 
-**Lottery fees:** collected fees are designated to buy $OGF back from the open market and burn it — reducing circulating supply. This arm of the [Repurchase Program](repurchase-programs.md) is ⚪ COMING.
+**Lottery fees:** collected fees are designated to buy $OGF back from the open market and burn it — reducing circulating supply. This arm of the [Repurchase Program](repurchase-programs.md) is  COMING.
 
 **Unclaimed $OGF:** winnings unclaimed after 10 Epochs are burned, further reducing supply.
 
@@ -77,10 +77,10 @@ In the Creation Era, a single player placed 551 of the Lottery's 869 bids and op
 | --- | --- |
 | Game | [lottery.ogrealm.xyz](https://lottery.ogrealm.xyz/) |
 | Program | `2CHDuw476jJk4oTtrKuA9PSvLsxSHsEQ3sLm3zJvwJsy` — [Solscan](https://solscan.io/account/2CHDuw476jJk4oTtrKuA9PSvLsxSHsEQ3sLm3zJvwJsy) |
-| Born | Lottery Epoch 1 = UEC 500 (2025-11-16) |
+| Born | Lottery Epoch 1 = Day 500 (2025-11-16) |
 | Epoch formula | Lottery Epoch = UEC − 499 |
 | Creation Era record | 9 pools · 869 bids · 14.5T+ $OGF distributed |
-| Repurchase | ⚪ COMING — [details](repurchase-programs.md) |
+| Repurchase | COMING — [details](repurchase-programs.md) |
 
 ## Unlocking the Degen
 
@@ -88,4 +88,4 @@ $OGF represents the primal degeneracy of the Realm, with OG Lottery the Institut
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

@@ -2,7 +2,7 @@
 description: Repurchase Programs of the Realm of OGs
 ---
 
-# ⚙️ Repurchase Programs
+# Repurchase Programs
 
 ## The Law of Balance
 
@@ -20,12 +20,12 @@ Each Repurchase Program is designed to, regularly and automatically:
 
 | Institution | Source | Repurchases | Final Action | Status |
 | --- | --- | --- | --- | --- |
-| 🛕 OG Mine | Mining fees | $OGG | Replenishes OG Mine | 🟢 **ACTIVE** |
-| 🏛️ OG Reserve | Reserve fees | $OGC | Replenishes OG Reserve | 🟠 **UNDER REPAIR** |
-| 🎰 OG Lottery | Lottery fees | $OGF | **Burns** the $OGF | ⚪ **COMING** |
+| OG Mine | Mining fees | $OGG | Replenishes OG Mine | **ACTIVE** |
+| OG Reserve | Reserve fees | $OGC | Replenishes OG Reserve | **UNDER REPAIR** |
+| OG Lottery | Lottery fees | $OGF | **Burns** the $OGF | **COMING** |
 
 {% hint style="info" %}
-**The badges are honest, and they are live.** The Realm audits its own engines: the design above is law, and the status column states plainly which arms are executing onchain today. The Reserve arm is under repair by sovereign order; the Lottery arm is not yet deployed. When an arm fires, its badge turns green — watch the [Onchain Status](../canon/onchain-status.md) page.
+**The badges are honest, and they are live.** The Realm audits its own games: the design above is law, and the status column states plainly which arms are executing onchain today. The Reserve arm is under repair by sovereign order; the Lottery arm is not yet deployed. When an arm fires, its badge turns green — watch the [Onchain Status](../canon/onchain-status.md) page.
 {% endhint %}
 
 ## Impact on the Realm
@@ -54,4 +54,4 @@ Watch the wallets yourself. That is the point of them.
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

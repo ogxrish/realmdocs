@@ -2,7 +2,7 @@
 description: Entering at a higher level — the bond, the court, the loop
 ---
 
-# ⚔️ The Knight's Path
+# The Knight's Path
 
 Most OGs climb. Some arrive. The Knight's Path is the Realm's door for those who come with capital and intent — and choose to enter at the level of the court.
 
@@ -15,12 +15,12 @@ Most OGs climb. Some arrive. The Knight's Path is the Realm's door for those who
 All three legs trade on the open market through the [Regulated Pools](../physics/liquidity-pools.md); the bond's live cost moves with the ladder and stands quoted on the [Onchain Status](../canon/onchain-status.md) page. Assembling it is itself a strategy:
 
 * **Buy the legs** — fastest; the pools price your urgency
-* **Earn the legs** — mine the Gold, farm the Coin, campaign the [Lottery](../games/og-lottery.md) for the Fool; slower, cheaper, and every step is recorded history
+* **Play for the legs** — mine the Gold, lock for the Coin, campaign the [Lottery](../games/og-lottery.md) for the Fool; slower, cheaper, and every step is recorded history
 * **Blend** — most of the court did both
 
 ## What It Buys
 
-Standing in the Mad OG's court. **$OGA allocations** — the Alchemy thread: at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904) an Epoch held as a Knight weighed six times an Epoch held as an OG. A seat at the **Roundtable**. **Priority commissions** when the Realm has work. And the rank's arithmetic itself: one of at most **1,000 seats that can ever exist** — and the court today is small (its live size is shown on the [Onchain Status](../canon/onchain-status.md) page).
+Standing in the Mad OG's court. **$OGA allocations** — the Alchemy thread: at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (Day 904) an Epoch held as a Knight weighed six times an Epoch held as an OG. A seat at the **Roundtable**. **Priority commissions** when the Realm has work. And the rank's arithmetic itself: one of at most **1,000 seats that can ever exist** — and the court today is small (its live size is shown on the [Onchain Status](../canon/onchain-status.md) page).
 
 ## What It Demands
 
@@ -36,4 +36,4 @@ Some Knights will become drunks, and some Knights will become Lords. The bond bu
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

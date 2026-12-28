@@ -2,7 +2,7 @@
 description: A brief overview of the Realm of OGs
 ---
 
-# 🌍 Overview
+# Overview
 
 ## A Game
 
@@ -20,7 +20,7 @@ Everything that matters in the Realm is written to the chain. Every emission, ev
 
 ## In Its Second Era
 
-Time in the Realm is measured in [Epochs](../physics/epochs.md) — and Epochs are gathered into Eras of 700. The first era, the **Creation Era** (UEC 1–699), is sealed: the tokens were struck, the Institutions raised, the games opened, and the first OGs proven. **Era II began at UEC Epoch 700.** It has not yet been named.
+Time in the Realm is measured in [Epochs](../physics/epochs.md) — and Epochs are gathered into Eras of 700. The first era, the **Creation Era** (Day 1–699), is sealed: the tokens were struck, the Institutions raised, the games opened, and the first OGs proven. **Era II began at UEC Epoch 700.** It has not yet been named.
 
 {% hint style="info" %}
 You are reading this inside a young, live, unfolding game. The board is already in motion — and your [Birth Epoch](how-to-enter.md) is waiting to be written.
@@ -48,4 +48,4 @@ The balance of power is shifting from the Mad OG to the OGs. New games are still
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

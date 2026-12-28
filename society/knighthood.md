@@ -2,7 +2,7 @@
 description: Security, standing, and the liquid bond of the Realm's court
 ---
 
-# 🛡️ Knighthood
+# Knighthood
 
 ## The Court of the Realm
 
@@ -24,7 +24,7 @@ Let a component lapse and the rank rolls away. Restore it, and the rank returns.
 
 * Each requirement is **0.1% of its token's supply** — at most **1,000 Knights can ever exist**
 * Every Knight seat is **triple-taxed**: it consumes a Capital seat, a Builder seat, and a Degen seat at once
-* At most **1,000 Knights can ever exist** — and the court today is small; its live size is counted every Epoch on the Face's [Census](https://ogrealm.com/census) (16 seated at UEC 816) and mirrored on the [Onchain Status](../canon/onchain-status.md) page
+* At most **1,000 Knights can ever exist** — and the court today is small; its live size is counted every Epoch on the site's [Census](https://ogrealm.com/oracle/population) (16 seated at Day 816) and mirrored on the [Onchain Status](../canon/onchain-status.md) page
 
 ## The Perks
 
@@ -45,4 +45,4 @@ For those who would enter the Realm at this level directly — capital first, co
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

@@ -2,7 +2,7 @@
 description: Time-based incentives of the Realm of OGs
 ---
 
-# 📈 Difficulty
+# Difficulty
 
 ## Proof of Work
 
@@ -28,9 +28,9 @@ The fee grows with the **square** of the count — exponentially, not linearly �
 
 | Game | Base fee | Difficulty term | Status |
 | --- | --- | --- | --- |
-| 🛕 OG Mine | 0.001225 SOL | (count)² × 0.000001 SOL | 🟢 proven |
-| 🏛️ OG Reserve | ≈ 0.001448 SOL | (count)² × 0.000001 SOL | 🟢 proven |
-| 🎰 OG Lottery | pending decode | (count)² × 0.000001 SOL | 🟡 same law presumed |
+| OG Mine | 0.001225 SOL | (count)² × 0.000001 SOL | proven |
+| OG Reserve | ≈ 0.001448 SOL | (count)² × 0.000001 SOL | proven |
+| OG Lottery | pending decode | (count)² × 0.000001 SOL | same law presumed |
 
 Live base values are carried on the [Onchain Status](../canon/onchain-status.md) page.
 
@@ -60,12 +60,12 @@ When the curve resets differs by Game — and the difference is itself a mechani
 
 | Game | Difficulty resets… |
 | --- | --- |
-| 🛕 OG Mine | every Epoch (00:00 UTC) |
-| 🏛️ OG Reserve | every Epoch (00:00 UTC) |
-| 🎰 OG Lottery | **only upon a winning Final Bid** — the curve climbs across Epochs until a Pool closes |
+| OG Mine | every Epoch (00:00 UTC) |
+| OG Reserve | every Epoch (00:00 UTC) |
+| OG Lottery | **only upon a winning Final Bid** — the curve climbs across Epochs until a Pool closes |
 
 The Lottery's unresetting curve is what makes its late game expensive, its early game cheap, and its timing a discipline of its own. Those who learn to read the curve learn to read the Realm.
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

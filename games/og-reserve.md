@@ -2,7 +2,7 @@
 description: Allocator of the Realm of OGs
 ---
 
-# 🏛️ OG Reserve
+# OG Reserve
 
 ## Established by OG Bank
 
@@ -69,9 +69,9 @@ The full game theory lives in [Paths of Play — Hard Mode](../paths/mode-5-arbi
 | --- | --- |
 | Game | [reserve.ogrealm.xyz](https://reserve.ogrealm.xyz/) |
 | Program | `D3FxBBz3Kdf43AkCBZz6kSnkfjRrhGYPxFkUgjnV41Ch` — [Solscan](https://solscan.io/account/D3FxBBz3Kdf43AkCBZz6kSnkfjRrhGYPxFkUgjnV41Ch) |
-| Born | Reserve Epoch 1 = UEC 139 (2024-11-20) |
+| Born | Reserve Epoch 1 = Day 139 (2024-11-20) |
 | Epoch formula | Reserve Epoch = UEC − 138 |
-| Repurchase | 🟠 UNDER REPAIR — [details](repurchase-programs.md) |
+| Repurchase | UNDER REPAIR — [details](repurchase-programs.md) |
 
 ## OGs Secure the Realm
 
@@ -81,4 +81,4 @@ Unlike an outer-world institution like the Federal Reserve, OG Reserve — compr
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

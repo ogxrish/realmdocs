@@ -1,8 +1,8 @@
 ---
-description: UEC 904 — the Realm judged its gameboard. The record of the Fourth Game.
+description: Day 904 — the Realm judged its gameboard. The record of the Fourth Game.
 ---
 
-# 🪂 The Alchemy Airdrop
+# The Alchemy Airdrop
 
 ## The Fourth Game, complete
 
@@ -13,12 +13,12 @@ The **OG Airdrop** is the fourth game of the Realm — the engine of distributio
 On that day the OG Airdrop sent **500,000 [$OGA](../physics/tokens/oga.md)** — half of all that will ever exist — to **46 Citizens** of the Realm, in whole tokens, each share by the Mad OG's own hand. There was nothing to claim and nothing to sign.
 
 {% hint style="success" %}
-The full record — every Citizen's score, share, and where each stands today — is kept on the Face: [ogrealm.com/airdrop](https://ogrealm.com/airdrop). Any wallet may read its own record in the [Terminal](https://terminal.ogrealm.com).
+The full record — every Citizen's score, share, and where each stands today — is kept on the site: [ogrealm.com/airdrop](https://ogrealm.com/airdrop). Any wallet may read its own record on [its own page](https://ogrealm.com/you).
 {% endhint %}
 
 ## Who Was Counted
 
-**Citizens.** The floor was the [OG gate](../society/citizenship.md) — 100M $OGC liquid, or any higher Class — held at the close of UEC 901, when the record closed. No registration existed; the chain already knew who each one was.
+**Citizens.** The floor was the [OG gate](../society/citizenship.md) — 100M $OGC liquid, or any higher Class — held at the close of Day 901, when the record closed. No registration existed; the chain already knew who each one was.
 
 ## How the Realm Judged
 
@@ -31,7 +31,7 @@ The Realm judged **its own gameboard and history** — not a snapshot, not a scr
 | **Loyalty** | 20 | The value held and locked in the Realm across the last ninety Epochs |
 | **Arrival** | 10 | How early the wallet first touched the Realm (its [Birth Epoch](../realm/how-to-enter.md)) |
 
-**The share was the score, squared.** A record twice as strong earned four times the share. Every share was rounded to a whole token, and the 46 shares sum to exactly 500,000.
+**The share was the score, squared.** A record twice as strong received four times the share. Every share was rounded to a whole token, and the 46 shares sum to exactly 500,000.
 
 {% hint style="warning" %}
 What was always certain proved true: **history could not be purchased retroactively.** Every Epoch before the record closed was either on a Citizen's record or it was not.
@@ -48,11 +48,11 @@ What was always certain proved true: **history could not be purchased retroactiv
 
 | When | What |
 | --- | --- |
-| Through UEC 901 (2026-12-22) | The record built — citizenship, play, and history |
+| Through Day 901 (2026-12-22) | The record built — citizenship, play, and history |
 | Before the seal | Self-lookup stood open: any wallet could read its own record as the Realm saw it |
 | 2026-12-23 | **The Seal** — 46 shares fixed, in whole tokens |
-| **UEC 904 (2026-12-25)** | **The Alchemy Airdrop** — 46 sends, 500,000 $OGA |
-| UEC 905 (2026-12-26) | The Crown names the next horizon |
+| **Day 904 (2026-12-25)** | **The Alchemy Airdrop** — 46 sends, 500,000 $OGA |
+| Day 905 (2026-12-26) | The Crown names the next horizon |
 
 ## What Comes After
 
@@ -60,4 +60,4 @@ The Crown has named the next horizon: **the fifth game**. It will crown **Kings*
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06) · the record entered · UEC 905 (2026-12-26)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06) · the record entered · Day 905 (2026-12-26)*

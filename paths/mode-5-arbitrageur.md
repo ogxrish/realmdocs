@@ -1,8 +1,8 @@
 ---
-description: Hard mode — cross-engine plays, timing, and game theory
+description: Hard mode — cross-game plays, timing, and game theory
 ---
 
-# ♟️ Mode 5 · The Arbitrageur
+# Mode 5 · The Arbitrageur
 
 Hard mode. Everything below is legal, onchain, and already being done by someone quieter than you. The Realm teaches the mechanics of success transparently — mastery is in the execution.
 
@@ -23,14 +23,14 @@ The [Reserve](../games/og-reserve.md) pays the **second-largest** slot — a sta
 
 The [Lottery](../games/og-lottery.md) ends on a soundless Epoch — so the Final Bid is a bet on *everyone else's absence*. The plays: bid-count compounding early (cheap claims on half the pool while the curve is low — it resets only on a win); pot-odds patience as the pool's accumulated $OGF grows against the climbing fee; and the closer's read — quiet hours, exhausted bidders, a fee already too steep for casual snipers. In the Creation Era, one player took 551 of 869 bids and opened 7 of 9 pools: vigilance, industrialized.
 
-## Cross-Engine Loops
+## Cross-Game Loops
 
-The engines feed each other, and a position can travel the whole circuit: mine Gold cheap in empty Epochs → lock it for $OGC yield (the Reserve's river) → fund Coin-denominated thresholds or Lottery campaigns with the yield → claims and prizes flow back through the [pools](../physics/liquidity-pools.md) you may also be lording. Each junction has a fee, a timing, and a class consequence — the loop is one machine to those who run it whole.
+The games feed each other, and a position can travel the whole circuit: mine Gold cheap in empty Epochs → lock it to draw $OGC (the Reserve's river) → fund Coin-denominated thresholds or Lottery campaigns with that Coin → claims and prizes flow back through the [pools](../physics/liquidity-pools.md) you may also be lording. Each junction has a fee, a timing, and a class consequence — the loop is one machine to those who run it whole.
 
 ## Threshold & Horizon Plays
 
 * **Quota races** — every [Class gate](../society/classes.md) is a finish line with countable runners; approaching wallets are forced buyers
-* **The Noble float** — ~1% of $OGA crowns a Noble, and at UEC 904 the Alchemy raised fourteen in a day. A seat is kept only by holding; the Court is counted live.
+* **The Noble float** — ~1% of $OGA crowns a Noble, and at Day 904 the Alchemy raised fourteen in a day. A seat is kept only by holding; the Court is counted live.
 * **Seat deflation** — every $OGF burn retires Degen seats forever; scarcity has a schedule
 * **Era horizons** — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) judged history; history is accumulated *before* events, not at them. The fifth game is the next
 
@@ -40,4 +40,4 @@ Hard mode's only warning: everything here is visible to everyone else too. The R
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

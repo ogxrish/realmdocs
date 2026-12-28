@@ -2,7 +2,7 @@
 description: The primal degeneracy of the Realm
 ---
 
-# 🟢 $OGF — OG Fool
+# $OGF — OG Fool
 
 <figure><img src="../../.gitbook/assets/Realms_Coins_Fool.png" alt="$OGF token"><figcaption>The official $OGF token — verify the mint in the <a href="../../canon/verified-registry.md">Verified Registry</a></figcaption></figure>
 
@@ -20,11 +20,11 @@ The Fool is the only Realm token that **burns**. Unclaimed winnings burn. Repurc
 | Supply | **1,000,000,000,000,000** (1Q — sealed at creation; reduces via burns) |
 | Decimals | **4** (non-standard — verify carefully) |
 | Mint | `EQyRaajDZLEEdSrU8Hws29LWjDJczGKB1CV6jrWcZJn9` — [Solscan](https://solscan.io/token/EQyRaajDZLEEdSrU8Hws29LWjDJczGKB1CV6jrWcZJn9) |
-| Struck | UEC 1 — 2024-07-05, from `ogrealm.sol` |
+| Struck | Day 1 — 2024-07-05, from `ogrealm.sol` |
 
 ## In Motion
 
-* **Released** by the 🎰 Lottery: 1B in its first Epoch, +1B more each Epoch after — an accelerating flood from an 800T endowment
+* **Released** by the  Lottery: 1B in its first Epoch, +1B more each Epoch after — an accelerating flood from an 800T endowment
 * **Won** through pools: the Final Bid takes 50%; all prior bids share the rest
 * **Burned**: unclaimed prizes after 10 Epochs, and repurchased supply — the deflation of the Fool
 * **Bonded:** 10% locked forever in its [Realm Pool](../liquidity-pools/realm-pools.md) ($OGC–$OGF)
@@ -32,7 +32,7 @@ The Fool is the only Realm token that **burns**. Unclaimed winnings burn. Repurc
 ## Sworn Class
 
 {% hint style="success" %}
-**$OGF guards the Degen 🎲.** Hold 1,000,000,000,000 $OGF liquid — 0.1% of supply — and you stand among the entrepreneurs of the Realm. Every burn shrinks the number of Degens that can ever exist. The Fool is also one third of the [Knight's bond](../../society/knighthood.md).
+**$OGF guards the Degen .** Hold 1,000,000,000,000 $OGF liquid — 0.1% of supply — and you stand among the entrepreneurs of the Realm. Every burn shrinks the number of Degens that can ever exist. The Fool is also one third of the [Knight's bond](../../society/knighthood.md).
 {% endhint %}
 
 ## Where It Pools
@@ -42,4 +42,4 @@ The Fool is the only Realm token that **burns**. Unclaimed winnings burn. Repurc
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

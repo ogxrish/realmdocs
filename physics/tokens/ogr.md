@@ -2,7 +2,7 @@
 description: The total power of the Realm
 ---
 
-# 🟣 $OGR — OG Realm
+# $OGR — OG Realm
 
 <figure><img src="../../.gitbook/assets/Realms_Coins_Realm.png" alt="$OGR token"><figcaption>The official $OGR token — verify the mint in the <a href="../../canon/verified-registry.md">Verified Registry</a></figcaption></figure>
 
@@ -20,11 +20,11 @@ $OGR is the total power of the Realm in a single indivisible-in-spirit form. Who
 | Supply | **1** (sealed forever — mint authority null) |
 | Decimals | 9 |
 | Mint | `6BDG2QQvCaavLcK3HZ4218VeLY5E7YfBfDTTYortUad5` — [Solscan](https://solscan.io/token/6BDG2QQvCaavLcK3HZ4218VeLY5E7YfBfDTTYortUad5) |
-| Struck | UEC 1 — 2024-07-05, from `ogrealm.sol` |
+| Struck | Day 1 — 2024-07-05, from `ogrealm.sol` |
 
 ## In Motion
 
-$OGR does not flow. It presides. No Game emits it, no engine spends it. Its market exists in fractions — billionths of the Realm's total power, traded by those who understand what a denominator of one means. Its price is the Realm's own statement of its worth.
+$OGR does not flow. It presides. No Game emits it and none spends it. Its market exists in fractions — billionths of the Realm's total power, traded by those who understand what a denominator of one means. Its price is the Realm's own statement of its worth.
 
 ## Sworn Purpose
 
@@ -39,4 +39,4 @@ The unique purpose of $OGR will be revealed in time. OGs must learn to be comfor
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

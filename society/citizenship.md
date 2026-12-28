@@ -2,7 +2,7 @@
 description: The OG floor — and what the Realm owes its own
 ---
 
-# 💎 Citizenship
+# Citizenship
 
 ## The Floor
 
@@ -15,8 +15,8 @@ description: The OG floor — and what the Realm owes its own
 ## What Citizens Are
 
 * **Counted.** Citizens stand in the Realm's census — ranked, classed, and remembered by [Birth Epoch](../realm/how-to-enter.md).
-* **Standing.** The 💎 OG is the common man of the Realm — and although there is a place for every OG, there are no equals. The ladder rises from here.
-* **Eligible.** When the Realm rewards its own — as it did at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md), UEC 904 — it is the citizens it judges, by their gameboard and their history.
+* **Standing.** The  OG is the common man of the Realm — and although there is a place for every OG, there are no equals. The ladder rises from here.
+* **Eligible.** When the Realm rewards its own — as it did at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md), Day 904 — it is the citizens it judges, by their gameboard and their history.
 
 ## The Age of a Citizen
 
@@ -32,4 +32,4 @@ Hold any Realm token beneath the floor and you walk the Realm unranked — prese
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

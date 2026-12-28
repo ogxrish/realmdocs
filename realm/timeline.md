@@ -2,11 +2,11 @@
 description: An extensive order of the Realm's milestones — every claim linked to the chain
 ---
 
-# 🗓️ Timeline
+# Timeline
 
 The Realm's history is not asserted. It is proven. Every milestone below carries its transaction — click through to the chain and verify with your own eyes.
 
-## The Creation Era — UEC 1–699 (Sealed)
+## The Creation Era — Day 1–699 (Sealed)
 
 ### Pre-OG
 
@@ -21,7 +21,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>Tokens are minted — UEC 1.</strong><br>In order to facilitate the mechanics of all activity to be had within the Realm, Mad OG divided the entire value of the Realm into 6 tokens.</summary>
+<summary><strong>Tokens are minted — Day 1.</strong><br>In order to facilitate the mechanics of all activity to be had within the Realm, Mad OG divided the entire value of the Realm into 6 tokens.</summary>
 
 * 07/05/24 - OG Realm wallet is funded - ([Solscan](https://solscan.io/tx/4Kwmo2fd7wcciTNmQKuSmyhQUGceVk6SvMhL41QVRtxeJ7p69jvfxurMn79aPTCPNzF4i5MbJDvhsrcGre5pzdJE))
 * 07/05/24 - OG Realm tokens are minted
@@ -36,7 +36,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>OG Bank is established — UEC 2.</strong><br>The first of the Realm's Institutions to be established, OG Bank is tasked with the duty of protecting the Realm's value by safeguarding nearly all of the Realm tokens.</summary>
+<summary><strong>OG Bank is established — Day 2.</strong><br>The first of the Realm's Institutions to be established, OG Bank is tasked with the duty of protecting the Realm's value by safeguarding nearly all of the Realm tokens.</summary>
 
 * 07/06/24 - OG Bank wallet is funded - ([Solscan](https://solscan.io/tx/3pqsyiYmyaGcA2zuYbZsfov9XWwyCyc9ogY349dcX4RzPkbhCKzWENdjJoNyKkTLKB5ApmMBfvv59aERb2pG5t43))
 * 07/06/24 - OG Bank wallet receives Realm tokens
@@ -51,7 +51,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>OG Lab is established — UEC 2.</strong><br>A relatively unknown and mysterious new Institution appears as OG Bank transfers the Realm's OG Alchemy ($OGA) token to OG Lab.</summary>
+<summary><strong>OG Lab is established — Day 2.</strong><br>A relatively unknown and mysterious new Institution appears as OG Bank transfers the Realm's OG Alchemy ($OGA) token to OG Lab.</summary>
 
 * 07/06/24 - OG Lab wallet is funded - ([Solscan](https://solscan.io/tx/2rX7UiDBs66fzuenoQFb95js6S7yKSib9ub8ZFiN4FPzb7df1e8XDszwyynKgSsm6Cy3q1MZQmHFEi8vWHAExfcx))
 * 07/06/24 - OG Bank transfers 70% $OGA to OG Lab — the first of two stages (80% total) - ([Solscan](https://solscan.io/tx/2dSNQkLGfqroubWXJwH32CUwsQ7Yav1ejF6F2u8YaMvHnebDfYFGVZL9ySLnKfPWE8ATMjUcoVjYRuJSjNLadp3c))
@@ -60,7 +60,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>Realm Pools are created — UEC 3.</strong><br>OG Bank integrates a framework for the entire token-physics of the Realm by bonding the 6 tokens to each other permanently, unifying the tokens and establishing the hierarchy.</summary>
+<summary><strong>Realm Pools are created — Day 3.</strong><br>OG Bank integrates a framework for the entire token-physics of the Realm by bonding the 6 tokens to each other permanently, unifying the tokens and establishing the hierarchy.</summary>
 
 * 07/07/24 - Realm Pools are created
   * OG Bank adds 10% $OGR and 10% $OGM to $OGR-$OGM LP - ([Solscan](https://solscan.io/tx/4HwgLeanrXZM2L9SqhZsAiNsEwfmhnRogTXY42goDNVZrxLWPVrQKWCXCWQYHTgo9GNh3SaJTnhgiaMHBraeEUZ))
@@ -95,7 +95,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>OG Mine is established — Mine Epoch 1 = UEC 26.</strong><br>The first of its kind, OG Mine is given the sole duty of fairly distributing the scarce reserves of the Realm, OG Gold ($OGG), and begins emissions.</summary>
+<summary><strong>OG Mine is established — Mine Epoch 1 = Day 26.</strong><br>The first of its kind, OG Mine is given the sole duty of fairly distributing the scarce reserves of the Realm, OG Gold ($OGG), and begins emissions.</summary>
 
 * 07/25/24 - OG Mine wallet is funded - ([Solscan](https://solscan.io/tx/Ad4r1wQ8mmBP1HwvGMr7arXcYhiTwJBDdvRtX2xTvQknGUuHCTqksmxUnuybBeZ7H6d9UPZmYrcr4QUPhebUzCL))
 * 07/25/24 - OG Bank transfers 60% $OGG to OG Mine - ([Solscan](https://solscan.io/tx/48YauWagRUPG6PH1VLvnnAeMTAV1M4h6dhzvXjphQJZFPJPpMwv6R4CzPdiN1YD7PSDpc9eq3FQBh9yXWKy8mDA6))
@@ -107,13 +107,13 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>OG Reserve is established — Reserve Epoch 1 = UEC 139.</strong><br>Built to empower OGs within the Realm to secure and safeguard their hard-earned $OGG within OG Reserve, yielding them OG Coin ($OGC) for their stake.</summary>
+<summary><strong>OG Reserve is established — Reserve Epoch 1 = Day 139.</strong><br>Built to empower OGs within the Realm to secure and safeguard their mined $OGG within OG Reserve, which pays them OG Coin ($OGC) while it is locked.</summary>
 
 * 11/18/24 - OG Reserve wallet is funded - ([Solscan](https://solscan.io/tx/4xANoD3jqdzjSuTMjqfZkBNvejxWzrj3xhWkKo6VzjuZs4GVa2iRYFKSGLm43N2Qe3PsJxLWQ3gBmtrFZvuQzNzN))
 * 11/18/24 - OG Bank transfers 70% $OGC to OG Reserve - ([Solscan](https://solscan.io/tx/7BP7n4VaCUxwuGk62Zz1ZhPVPTaEJhNnVVoiDzN1UAJmT575efm6ZZd3iGrmeG8WswpiJjNYwsiCCpf7sHZA3uL))
 * 11/19/24 - OG Reserve wallet loads 70% $OGC to OG Reserve program - ([Solscan](https://solscan.io/tx/Hfg7D5XC2WHtSCPU8atHxT4JSubWp1fgbS49phwdkMCivtrFgcswb3LEKpZn2ywXwfVXQAF6wVeEgdfjv1RnHTY))
 * 11/19/24 - $OGG locking begins
-* 11/20/24 - $OGC emissions begin (00:00 UTC boundary — Reserve Epoch 1 = UEC 139)
+* 11/20/24 - $OGC emissions begin (00:00 UTC boundary — Reserve Epoch 1 = Day 139)
 * 09/30/25 - [Repurchase Program](../games/repurchase-programs.md) is launched
 
 </details>
@@ -147,7 +147,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>Realm Docs are published — UEC 170.</strong><br>Casting the Realm in light and clarity, detailed Docs for the Realm arrived, democratizing information, wisdom, and choice for all OGs within.</summary>
+<summary><strong>Realm Docs are published — Day 170.</strong><br>Casting the Realm in light and clarity, detailed Docs for the Realm arrived, democratizing information, wisdom, and choice for all OGs within.</summary>
 
 * 12/21/24 - [Docs](../the-gates.md) are published
 
@@ -190,21 +190,21 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>OG Lottery is established — and reborn. Lottery Epoch 1 = UEC 500.</strong><br>The Realm's high-stakes Institution arrives to test the primal urges of OGs, as OG Lottery begins releasing and burning OG Fool ($OGF). After a first age of operation, the Lottery is rebooted with bug fixes onto its own sovereign program — the canonical Lottery that runs today.</summary>
+<summary><strong>OG Lottery is established — and reborn. Lottery Epoch 1 = Day 500.</strong><br>The Realm's high-stakes Institution arrives to test the primal urges of OGs, as OG Lottery begins releasing and burning OG Fool ($OGF). After a first age of operation, the Lottery is rebooted with bug fixes onto its own sovereign program — the canonical Lottery that runs today.</summary>
 
 * 03/05/25 - OG Lottery wallet is funded - ([Solscan](https://solscan.io/tx/2iwb3cVcmchuYHayb4139aYsyySB2fnP2gbqKz8i8fRKTfMZSeQ52eYbXqmpBvpSa7Y5Nx1qLEjVWE42VfTRXnyE))
 * 03/05/25 - OG Bank transfers 80% $OGF to OG Lottery - ([Solscan 1](https://solscan.io/tx/3YTyK5hKouuiG9guroeABoRAcbvvg2w9pWvbhYsdrn1nrr79E5ZfZpQxaC7rqEK3FbM55ACF9AsmsN3SMUdxLoJJ), [Solscan 2](https://solscan.io/tx/5qG5cxcJmiovXmhVhq1BWApm6ByywWPQ3XJv1anDUTZNAD5WcuPmjcfcY5qkvV8EbZH4siPgJ9YCZ6y1GmY28cqq))
 * 09/09/25 - OG Lottery wallet loads 80% $OGF to OG Lottery program - ([Solscan](https://solscan.io/tx/3ztndtSm993yFKRcEzMGVMGEiS8hitLQgtGmcHD8woixF81MMcjoC9bEuuEWawWitVuvoqXE9mgNksWTERGMsCRc))
 * 09/10/25 - $OGF emissions begin (the First Age)
 * 10/01/25 - [Repurchase Program](../games/repurchase-programs.md) is launched
-* 11/16/25 - OG Lottery program reborn onchain — **Lottery Epoch 1 = UEC 500**
+* 11/16/25 - OG Lottery program reborn onchain — **Lottery Epoch 1 = Day 500**
 * 11/17/25 - OG Lottery is rebooted with bug fixes; the first bid of the new age is cast
 
 </details>
 
 <details>
 
-<summary><strong>The Classes are announced — UEC 501.</strong><br>As the player base grows and fortunes accumulate, OGs begin to emerge into new Classes — unlocking an entirely new level of the game.</summary>
+<summary><strong>The Classes are announced — Day 501.</strong><br>As the player base grows and fortunes accumulate, OGs begin to emerge into new Classes — unlocking an entirely new level of the game.</summary>
 
 * 11/17/25 - The [Class system](../society/classes.md) is published — OG, Degen, Builder, Capital, Knight, Noble; Guardian and King sealed
 * In the months that follow, the first Knights assemble their bonds and the court of the Realm takes form
@@ -215,7 +215,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>The Alchemy Airdrop is seeded — the OG Airdrop wallet is funded.</strong><br>In the closing epochs of the Creation Era, OG Lab transfers half of the OG Alchemy ($OGA) supply to the OG Airdrop wallet, and OG Bank tops the Lab back to its 30% institutional floor — completing the 80/50/30 $OGA structure ahead of the Alchemy Airdrop at UEC 904.</summary>
+<summary><strong>The Alchemy Airdrop is seeded — the OG Airdrop wallet is funded.</strong><br>In the closing epochs of the Creation Era, OG Lab transfers half of the OG Alchemy ($OGA) supply to the OG Airdrop wallet, and OG Bank tops the Lab back to its 30% institutional floor — completing the 80/50/30 $OGA structure ahead of the Alchemy Airdrop at Day 904.</summary>
 
 * 05/05/26 - OG Lab transfers 50% $OGA (500,000) to the OG Airdrop wallet - ([Solscan](https://solscan.io/tx/JtKZVBrpps8hjj9BEXWNDjG8aQBKCTvPiFfaEuPAhvdN8uRVEL44AJvZhfzYhnAfXKzKSXVxDN7aMuNZRHF75WT))
 * 05/07/26 - OG Bank transfers a further 10% $OGA (100,000) to OG Lab — restoring the Lab to its 30% floor (80% endowed − 50% to the Airdrop) - ([Solscan](https://solscan.io/tx/5pjJu8QtzZJ54G7nbLJqSSPQWiX8tDqvapjgvkNkcVN88K8uyuQs2P9pbh3SKBv9CUgrAFyVq5qE7Y45R8JrzPoe))
@@ -224,10 +224,10 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 <details>
 
-<summary><strong>The Universal Epoch Clock is revealed — UEC 700. The Creation Era is sealed.</strong><br>The Mad OG names what had been running since the first block: the Realm's single sovereign calendar. Era I — the Creation Era, UEC 1–699 — is sealed, and the unnamed second era begins.</summary>
+<summary><strong>The Universal Epoch Clock is revealed — Day 700. The Creation Era is sealed.</strong><br>The Mad OG names what had been running since the first block: the Realm's single sovereign calendar. Era I — the Creation Era, Day 1–699 — is sealed, and the unnamed second era begins.</summary>
 
 * 06/04/26 - The [Universal Epoch Clock](../physics/epochs.md) is activated — UEC Epoch 700
-* 06/04/26 - Era I, the **Creation Era** (UEC 1–699), is sealed by sovereign decree
+* 06/04/26 - Era I, the **Creation Era** (Day 1–699), is sealed by sovereign decree
 * Era II begins, deliberately unnamed — *"Epoch 700 begins the next."*
 
 </details>
@@ -236,16 +236,16 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 
 | UEC | Date | Milestone |
 | --- | --- | --- |
-| 700 | 06/04/26 | ☀️ Universal Epoch Clock activated — Era II begins |
-| 703 | 06/07/26 | 🧮 The First Census — 37 citizens proven · the Book relaunched |
-| 705 | 06/09/26 | 👑 The Crown Oracle debuts — the price-of-record by a law of evidence |
-| 710 | 06/14/26 | 💵 The Proof of Reserves — the Realm made auditable |
-| 719 | 06/23/26 | 🎮 The Great Reckoning — the engines proven to conserve exactly |
-| 730 | 07/04/26 | ⚡ The Wire is lit — the Realm's raw stream, backfilled to the Creation |
-| 731 | 07/05/26 | 🔱 The Realm turns 2 — **the Face is unveiled** at [ogrealm.com](https://ogrealm.com) |
-| **904** | **12/25/26** | 🪂 [**The Alchemy Airdrop**](../era-2/alchemy-airdrop.md) — the Realm judged its gameboard: 500,000 $OGA sent to 46 Citizens, and the Court raised |
+| 700 | 06/04/26 | Universal Epoch Clock activated — Era II begins |
+| 703 | 06/07/26 | The First Census — 37 citizens proven · the Book relaunched |
+| 705 | 06/09/26 | The Crown Oracle debuts — the price-of-record by a law of evidence |
+| 710 | 06/14/26 | The Proof of Reserves — the Realm made auditable |
+| 719 | 06/23/26 | The Great Reckoning — the games proven to conserve exactly |
+| 730 | 07/04/26 | The Wire is lit — the Realm's raw stream, backfilled to the Creation |
+| 731 | 07/05/26 | The Realm turns 2 — **the site is unveiled** at [ogrealm.com](https://ogrealm.com) |
+| **904** | **12/25/26** | [**The Alchemy Airdrop**](../era-2/alchemy-airdrop.md) — the Realm judged its gameboard: 500,000 $OGA sent to 46 Citizens, and the Court raised |
 | 1399 | 05/03/28 | Era II closes |
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06) · Era II milestones added · UEC 816 (2026-09-28)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06) · Era II milestones added · Day 816 (2026-09-28)*

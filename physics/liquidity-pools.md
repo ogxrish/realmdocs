@@ -2,7 +2,7 @@
 description: Liquidity Pools of the Realm of OGs
 ---
 
-# 💧 Liquidity Pools
+# Liquidity Pools
 
 ## Protocol Liquidity
 
@@ -20,9 +20,9 @@ The Institutions of the Realm host a structured framework of **18 Regulated Pool
 
 | Type | Count | Nature | Steward |
 | --- | --- | --- | --- |
-| 🏰 [Realm Pools](liquidity-pools/realm-pools.md) | 5 | All 6 tokens permanently bonded to each other — **locked forever** | OG Bank |
-| ♾️ [Eternal Pools](liquidity-pools/eternal-pools.md) | 3 | 3 tokens permanently bonded to outer-world assets — **locked forever** | OG Bank |
-| 🌊 [Sanctioned Pools](liquidity-pools/sanctioned-pools.md) | 10 (V1 + V2) | 5 tokens liquidity-boosted to native SOL — **active, removable** | OG Lab |
+| [Realm Pools](liquidity-pools/realm-pools.md) | 5 | All 6 tokens permanently bonded to each other — **locked forever** | OG Bank |
+| [Eternal Pools](liquidity-pools/eternal-pools.md) | 3 | 3 tokens permanently bonded to outer-world assets — **locked forever** | OG Bank |
+| [Sanctioned Pools](liquidity-pools/sanctioned-pools.md) | 10 (V1 + V2) | 5 tokens liquidity-boosted to native SOL — **active, removable** | OG Lab |
 
 {% hint style="info" %}
 All Regulated Pools are built on Meteora on Solana. All carry a 0.25% fee rate, with the exception of V2 Sanctioned Pools at 1%.
@@ -34,7 +34,7 @@ All Regulated Pools are built on Meteora on Solana. All carry a 0.25% fee rate, 
 
 ## OG Participation
 
-OGs are heavily encouraged to participate in providing liquidity with their Realm tokens. The Bank's bonded **principal** is locked forever — but its **fee income is not**: fees accrue to OG Bank and are claimable at any time. To this day the Bank has never claimed them; they are its primary source of income, and the Realm expects the Bank to draw upon them in some way, at some time of its choosing. **OGs who pool alongside the Bank's permanent liquidity earn that same fee flow on their own positions**, atop a foundation that can never be pulled out from under them — and unlike the Bank's burned bonds, an OG's own position remains withdrawable.
+OGs are heavily encouraged to participate in providing liquidity with their Realm tokens. The Bank's bonded **principal** is locked forever — but its **fee income is not**: fees accrue to OG Bank and are claimable at any time. To this day the Bank has never claimed them; they are its primary source of income, and the Realm expects the Bank to draw upon them in some way, at some time of its choosing. **OGs who pool alongside the Bank's permanent liquidity receive that same fee flow on their own positions**, atop a foundation that can never be pulled out from under them — and unlike the Bank's burned bonds, an OG's own position remains withdrawable.
 
 OGs are also encouraged to set up their own pools outside the Regulated framework. Unique pairs with Realm tokens support the growth of the Realm — as does any pool offering better, more competitive rates.
 
@@ -44,4 +44,4 @@ Individual links to participate in every Regulated Pool can be found on the thre
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

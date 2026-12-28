@@ -2,7 +2,7 @@
 description: Giver of the Realm of OGs
 ---
 
-# 🛕 OG Mine
+# OG Mine
 
 ## Established by Mad OG
 
@@ -57,7 +57,7 @@ The Mine looks simple. It is not finished with you:
 
 * **The streak game** — consistency compounds; the decay law means every missed Epoch is Gold you can never mine at that price again
 * **The fee window** — mining early in the Epoch is structurally discounted; the difference between first and fiftieth is 2,500×
-* **Gold's three lives** — mined Gold can be held (toward [Capital 💰](../society/classes.md)), locked (into the [Reserve](og-reserve.md) for $OGC yield — at the price of its Class weight), or bonded (one third of the [Knight's vow](../society/knighthood.md))
+* **Gold's three lives** — mined Gold can be held (toward [Capital](../society/classes.md)), locked (into the [Reserve](og-reserve.md) to draw $OGC from the Reserve — at the price of its Class weight), or bonded (one third of the [Knight's vow](../society/knighthood.md))
 
 The full strategy layer lives in [Paths of Play](../paths/README.md).
 
@@ -67,9 +67,9 @@ The full strategy layer lives in [Paths of Play](../paths/README.md).
 | --- | --- |
 | Game | [mine.ogrealm.xyz](https://mine.ogrealm.xyz/) |
 | Program | `97PknNK44vrCKs88WpEXQwDqhRFS4SZwVVWyo2BjFstn` — [Solscan](https://solscan.io/account/97PknNK44vrCKs88WpEXQwDqhRFS4SZwVVWyo2BjFstn) |
-| Born | Mine Epoch 1 = UEC 26 (2024-07-30) |
+| Born | Mine Epoch 1 = Day 26 (2024-07-30) |
 | Epoch formula | Mine Epoch = UEC − 25 |
-| Repurchase | 🟢 ACTIVE — [details](repurchase-programs.md) |
+| Repurchase | ACTIVE — [details](repurchase-programs.md) |
 
 ## A Gift from Mad OG
 
@@ -77,4 +77,4 @@ $OGG represents the scarce reserves of the Realm, ever decreasing over the Realm
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

@@ -2,7 +2,7 @@
 description: From the outer gates to your first Epoch
 ---
 
-# 🧭 How to Enter
+# How to Enter
 
 No one is required to enter the Realm of OGs. But anyone who wishes to test their fate, certainly can. This is the way through the gates.
 
@@ -30,22 +30,22 @@ Verify every mint address against the [Verified Registry](../canon/verified-regi
 
 The moment your wallet first holds any Realm token — or first signs a transaction with a Realm game — the chain records your **Birth Epoch**: your permanent position in Realm history. It can never be reset, adjusted, or taken from you.
 
-An OG born at UEC 26 was present at the very first emission. An OG who enters today is born at UEC 800+ — early in a new era, and before the Alchemy. Wear your number accordingly.
+An OG born at Day 26 was present at the very first emission. An OG who enters today is born at Day 800+ — early in a new era, and before the Alchemy. Wear your number accordingly.
 
 {% hint style="success" %}
-**Read your own record.** Paste your wallet into the [Mirror](https://ogrealm.com/mirror) — no connection, no signing — and the Realm shows your Birth Epoch, your class, your House, and your standing toward the Alchemy.
+**Read your own record.** Paste your wallet into [your page](https://ogrealm.com/you) — no connection, no signing — and the Realm shows your Birth Epoch, your class, your House, and your standing toward the Alchemy.
 {% endhint %}
 
 ## 4 — Become a Citizen
 
-**Citizenship is the OG floor: 100,000,000 $OGC held liquid**, or any higher [Class](../society/classes.md). Citizens stand inside the Realm's society — counted, ranked, and eligible when the Realm rewards its own, as it did at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904).
+**Citizenship is the OG floor: 100,000,000 $OGC held liquid**, or any higher [Class](../society/classes.md). Citizens stand inside the Realm's society — counted, ranked, and eligible when the Realm rewards its own, as it did at the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (Day 904).
 
 ## 5 — Enter the Gathering Places
 
 * **Discord — the Arena, the gathering place behind the portal:** [discord.gg/ogrealm](https://discord.gg/ogrealm)
 * **Telegram — the Herald, the Realm's official channel:** [t.me/ogrealm](https://t.me/ogrealm) — crossings, the Crown's hand, the Final Bid, the large moves, the daily ticket, the Beacon. Every pulse of the Wire rides in [the pocket](https://t.me/OGRealmJesterBot/pocket).
 * **X — the Realm's storyline:** [@ogrealm\_](https://x.com/ogrealm_)
-* **The Face — the living Realm, read from Solana:** [ogrealm.com](https://ogrealm.com)
+* **The site — the living Realm, read from Solana:** [ogrealm.com](https://ogrealm.com)
 
 Classes are granted automatically in Discord based on the liquid holdings of your verified wallet.
 
@@ -61,4 +61,4 @@ It is advised to learn the game, and watch, before entering. The game is already
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06) · the Mirror and the Wire added · UEC 816 (2026-09-28)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06) · the wallet page and the Wire added · Day 816 (2026-09-28)*

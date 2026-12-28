@@ -2,23 +2,23 @@
 description: Classes of the Realm of OGs
 ---
 
-# 👤 Classes
+# Classes
 
-OGs have the opportunity to assume various roles in the Realm as defined by Classes — the social order of the Realm, made law at UEC 501 and granted automatically by the verified holdings of your wallet.
+OGs have the opportunity to assume various roles in the Realm as defined by Classes — the social order of the Realm, made law at Day 501 and granted automatically by the verified holdings of your wallet.
 
 ## The Ladder
 
 | Class | Role | Requirement (held LIQUID) |
 | --- | --- | --- |
-| 🔱 **Mad OG** | Ruler of the Realm | — |
-| 🔮 **Guardian** | Control | *Unreleased* |
-| 👑 **King** | Power | *Unreleased* |
-| 📚 **Noble** | Loyalty | 10,000 $OGA |
-| 🛡️ **Knight** | Security | 1M $OGG **+** 1B $OGC **+** 1T $OGF — simultaneously |
-| 💰 **Capital** | Wealth | 1,000,000 $OGG |
-| 🧱 **Builder** | Resources | 1,000,000,000 $OGC |
-| 🎲 **Degen** | Entrepreneurs | 1,000,000,000,000 $OGF |
-| 💎 **OG** | Commoners | 100,000,000 $OGC |
+| **Mad OG** | Ruler of the Realm | — |
+| **Guardian** | Control | *Unreleased* |
+| **King** | Power | *Unreleased* |
+| **Noble** | Loyalty | 10,000 $OGA |
+| **Knight** | Security | 1M $OGG **+** 1B $OGC **+** 1T $OGF — simultaneously |
+| **Capital** | Wealth | 1,000,000 $OGG |
+| **Builder** | Resources | 1,000,000,000 $OGC |
+| **Degen** | Entrepreneurs | 1,000,000,000,000 $OGF |
+| **OG** | Commoners | 100,000,000 $OGC |
 
 <figure><img src="../.gitbook/assets/class-ladder.svg" alt="The Class Ladder — Noble above Knight; the ladder mirrors the token ladder"><figcaption>The Class Ladder — Noble above Knight; the ladder mirrors the token ladder</figcaption></figure>
 
@@ -30,9 +30,9 @@ The three institutions of [the Crown](../power/mad-og.md) each anchor one of the
 
 | Institution | Anchors | Retains | The token it guards |
 | --- | --- | --- | --- |
-| 🔱 Mad OG | [$OGR](../physics/tokens/ogr.md) | **90%** | the total power |
-| 🏦 [OG Bank](../power/og-bank.md) | [$OGM](../physics/tokens/ogm.md) | **70%** | the core elements |
-| 🕋 [OG Lab](../power/og-lab.md) | [$OGA](../physics/tokens/oga.md) | **30%** (endowed 80%, gave 50% to the [Airdrop](../era-2/alchemy-airdrop.md), keeps 30%) | the dark science |
+| Mad OG | [$OGR](../physics/tokens/ogr.md) | **90%** | the total power |
+| [OG Bank](../power/og-bank.md) | [$OGM](../physics/tokens/ogm.md) | **70%** | the core elements |
+| [OG Lab](../power/og-lab.md) | [$OGA](../physics/tokens/oga.md) | **30%** (endowed 80%, gave 50% to the [Airdrop](../era-2/alchemy-airdrop.md), keeps 30%) | the dark science |
 
 These thresholds are **not enforced onchain** — no contract compels them. They are the generally accepted, generally understood levels of institutional control, balance, and weight. The Lab sits exactly at the floor by design: endowed 80% of $OGA, it supplied the entire 50% Airdrop and was topped back up to 30% — giving the supply to the people while keeping the weight that secures its domain. The Bank and the Mad OG hold well above the floor. That a ruler retains a controlling weight of his sovereign token is what keeps his powers his.
 
@@ -58,12 +58,12 @@ Every Class is scarce by arithmetic — the thresholds are fixed shares of fixed
 
 | Class | Share of sworn supply | Seats ever possible | Seat physics |
 | --- | --- | --- | --- |
-| 📚 Noble | 1% of $OGA | **100** | Gated — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (UEC 904) sent half the supply to 46 Citizens and raised fourteen Nobles in a single day; the Court is counted live |
-| 🛡️ Knight | 0.1% of three supplies | **≤ 1,000** | Triple-taxed — each Knight seat consumes a Capital, a Builder, and a Degen seat at once |
-| 💰 Capital | 0.1% of $OGG | **1,000** | Flexing — Gold staked into the Reserve abdicates the seat until it returns |
-| 🧱 Builder | 0.1% of $OGC | **1,000** | Expanding — the Reserve emits new Coin every Epoch for years to come |
-| 🎲 Degen | 0.1% of $OGF | **< 1,000, falling** | Deflationary — every burn of the Fool destroys future seats forever |
-| 💎 OG | 0.01% of $OGC | **10,000** | The widening commons |
+| Noble | 1% of $OGA | **100** | Gated — the [Alchemy Airdrop](../era-2/alchemy-airdrop.md) (Day 904) sent half the supply to 46 Citizens and raised fourteen Nobles in a single day; the Court is counted live |
+| Knight | 0.1% of three supplies | **≤ 1,000** | Triple-taxed — each Knight seat consumes a Capital, a Builder, and a Degen seat at once |
+| Capital | 0.1% of $OGG | **1,000** | Flexing — Gold staked into the Reserve abdicates the seat until it returns |
+| Builder | 0.1% of $OGC | **1,000** | Expanding — the Reserve emits new Coin every Epoch for years to come |
+| Degen | 0.1% of $OGF | **< 1,000, falling** | Deflationary — every burn of the Fool destroys future seats forever |
+| OG | 0.01% of $OGC | **10,000** | The widening commons |
 
 Live seat counts stand on the [Onchain Status](../canon/onchain-status.md) page. The races are public.
 
@@ -77,4 +77,4 @@ The OG floor — 100M $OGC liquid — is [Citizenship](citizenship.md) itself: t
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

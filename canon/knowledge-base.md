@@ -2,7 +2,7 @@
 description: Knowledge Base of the Realm of OGs
 ---
 
-# 🧠 Knowledge Base
+# Knowledge Base
 
 ## Information Database
 
@@ -21,7 +21,7 @@ Over time, the contents of the Knowledge Base will grow with the Realm.
 
 NPCs are characters controlled not by an OG, but by the Realm's own intelligence — essential to the story, helpful to players, and woven into the game world.
 
-### 🃏 Jester
+### Jester
 
 Jester is the Realm's first NPC. He has access to the entire Knowledge Base and is accessible in [Discord](https://discord.gg/ogrealm).
 
@@ -45,4 +45,4 @@ Humans ask Jester. Agents walk the [Agent's Gate](agents-gate.md). One canon, ma
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*

@@ -2,7 +2,7 @@
 description: The core elements of the Realm
 ---
 
-# ⚪ $OGM — OG Matter
+# $OGM — OG Matter
 
 <figure><img src="../../.gitbook/assets/Realms_Coins_Matter.png" alt="$OGM token"><figcaption>The official $OGM token — verify the mint in the <a href="../../canon/verified-registry.md">Verified Registry</a></figcaption></figure>
 
@@ -18,7 +18,7 @@ $OGM is the core elements of the Realm — the matter from which its physical fo
 | Supply | **1,000** (sealed forever) |
 | Decimals | 9 |
 | Mint | `F9og9QxJRmCh51gYBd27nhtvMgCR6mmotJu9Rcp9BEWn` — [Solscan](https://solscan.io/token/F9og9QxJRmCh51gYBd27nhtvMgCR6mmotJu9Rcp9BEWn) |
-| Struck | UEC 1 — 2024-07-05, from `ogrealm.sol` |
+| Struck | Day 1 — 2024-07-05, from `ogrealm.sol` |
 
 ## In Motion
 
@@ -27,7 +27,7 @@ The greater share of all $OGM rests in the vaults of [OG Bank](../../power/og-ba
 ## Sworn Purpose
 
 {% hint style="info" %}
-The unique purpose of $OGM is being revealed in time. Revealed at UEC 905: **the fifth game will crown Kings, and it will release 40% of the $OGM.** Its date, its rules and the King's gate are not yet announced. OGs must learn to be comfortable with this slow revelation of purpose.
+The unique purpose of $OGM is being revealed in time. Revealed at Day 905: **the fifth game will crown Kings, and it will release 40% of the $OGM.** Its date, its rules and the King's gate are not yet announced. OGs must learn to be comfortable with this slow revelation of purpose.
 {% endhint %}
 
 ## Where It Pools
@@ -38,4 +38,4 @@ The unique purpose of $OGM is being revealed in time. Revealed at UEC 905: **the
 
 ---
 
-*✓ Verified by the Mad OG · UEC 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06)*
