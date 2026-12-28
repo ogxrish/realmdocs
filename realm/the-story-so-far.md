@@ -28,7 +28,7 @@ At Day 26, the [OG Mine](../games/og-mine.md) opened — the Giver, emitting 1% 
 
 At Day 139, the [OG Reserve](../games/og-reserve.md) opened — the Allocator, paying a constant river of $OGC to those who lock their hard-won $OGG and play its strange, elegant game: the slot that finishes *second* takes the prize.
 
-A year passed this way. The Discord walls opened to the public. Fees in $OGC arrived. The Knowledge Base and the Realm's first NPC, Jester, came online. Quietly, fortunes were forming.
+A year passed this way. The Discord walls opened to the public. Fees in $OGC arrived. The Knowledge Base and the Realm's first Sentient, the Jester, came online. Quietly, fortunes were forming.
 
 ## The Lottery and the Classes — Day 500–501
 

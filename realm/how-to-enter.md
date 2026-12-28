@@ -42,8 +42,8 @@ An OG born at Day 26 was present at the very first emission. An OG who enters to
 
 ## 5 — Enter the Gathering Places
 
-* **Discord — the Arena, the gathering place behind the portal:** [discord.gg/ogrealm](https://discord.gg/ogrealm)
-* **Telegram — the Herald, the Realm's official channel:** [t.me/ogrealm](https://t.me/ogrealm) — crossings, the Crown's hand, the Final Bid, the large moves, the daily ticket, the Beacon. Every pulse of the Wire rides in [the pocket](https://t.me/OGRealmJesterBot/pocket).
+* **Discord, the Realm's hall:** [discord.gg/ogrealm](https://discord.gg/ogrealm)
+* **Telegram, the Realm's official channel, kept by the Scribe:** [t.me/ogrealm](https://t.me/ogrealm) — crossings, the Crown's hand, the Final Bid, the large moves, the daily ticket, the Beacon. Every pulse of the Wire rides in [the pocket](https://t.me/OGRealmJesterBot/pocket).
 * **X — the Realm's storyline:** [@ogrealm\_](https://x.com/ogrealm_)
 * **The site — the living Realm, read from Solana:** [ogrealm.com](https://ogrealm.com)
 

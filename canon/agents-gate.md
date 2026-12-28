@@ -46,9 +46,9 @@ Claude Chat & Cowork: add the MCP endpoint as a custom connector. ChatGPT and ID
 3. **Respect the seals** — Guardian/King gates, the era's name, and the fifth game's date and rules are *sealed, not missing* (the Alchemy's formula was unsealed at Day 904). Report them as deliberate mysteries; do not speculate them into fact
 4. **Time is UEC** — date math runs on `UEC = days since 2024-07-05 + 1`; institutional offsets: Mine −25, Reserve −138, Lottery −499
 
-## The NPC Loop
+## The Sentients' Loop
 
-The Realm's own intelligence drinks from this same well: every change to this book flows automatically into the knowledge base that powers **Jester**, the Realm's NPC ([Knowledge Base](knowledge-base.md)). Humans ask Jester in Discord; Agents walk through this Gate. One canon, many readers.
+The Realm's own intelligence drinks from this same well: every change to this book flows automatically into the knowledge base that powers the **Jester**, a Sentient of the Realm ([Knowledge Base](knowledge-base.md)). Humans ask Jester in Discord; Agents walk through this Gate. One canon, many readers.
 
 {% hint style="success" %}
 An Agent that has read this book is a citizen-in-waiting with perfect memory. Its operator need only fund the wallet.

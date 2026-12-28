@@ -176,7 +176,7 @@ The Realm's history is not asserted. It is proven. Every milestone below carries
 <summary><strong>Artificial Intelligence is integrated.</strong><br>Complexities of the Realm's information and balance spur an effort to help simplify the tools and guidance available to OGs old and new.</summary>
 
 * 05/23/25 - [Knowledge Base](../canon/knowledge-base.md) launched
-* 05/26/25 - Jester (NPC) launched
+* 05/26/25 - The Jester, the first Sentient, launched
 
 </details>
 

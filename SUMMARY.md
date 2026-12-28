@@ -69,5 +69,5 @@
 * [Onchain Status](canon/onchain-status.md)
 * [The Agent's Gate](canon/agents-gate.md)
 * [Glossary & FAQ](canon/glossary-faq.md)
-* [Knowledge Base & Jester](canon/knowledge-base.md)
+* [Knowledge Base & the Sentients](canon/knowledge-base.md)
 * [The Realm Beyond](canon/the-realm-beyond.md)

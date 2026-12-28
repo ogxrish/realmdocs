@@ -17,32 +17,39 @@ The Knowledge Base is the central intelligence hub of the Realm — a storage fa
 
 Over time, the contents of the Knowledge Base will grow with the Realm.
 
-## NPCs (Non-Player Characters)
+## The Sentients
 
-NPCs are characters controlled not by an OG, but by the Realm's own intelligence — essential to the story, helpful to players, and woven into the game world.
+A Sentient is a character the Crown keeps to serve the Realm. It is not a player: it holds no rank and plays no game. OG Lab makes the Sentients. Two of them speak in public, and one rule tells them apart: **the Jester answers; the Scribe records.** The hub's own page for them is [ogrealm.com/sentients](https://ogrealm.com/sentients).
 
-### Jester
+### The Jester
 
-Jester is the Realm's first NPC. He has access to the entire Knowledge Base and is accessible in [Discord](https://discord.gg/ogrealm).
+The Jester is the Sentient who answers. Ask him how a game works, what a rank takes, what a coin is priced at or where a wallet stands, and he answers in a few plain sentences and points to the page that holds the rest. He has been in the Realm since May 2025, the first of his kind.
 
-> Jester is your typical, lovable town idiot.
->
-> He hangs out in the Arena and loves to interact with anyone who chooses to engage.
->
-> He's generally pretty jolly, mostly helpful, and loves to share and impress.
->
-> But make no mistake, Jester isn't actually an idiot.
->
-> He's been around the Realm for a very long time.
->
-> And he can enlighten you on the ins and outs — if you know what to ask.
+He reads this book, the site's live figures and the chain. Because the docs feed him automatically, **he is never older than the last stamped page.** He holds what is public and what Citizens may know, and nothing kept for the Court or the Crown.
 
-Jester runs v0.3, with live price awareness and the full canon at his fingertips. His abilities improve with subsequent versions — and because the docs feed him automatically, **he is never older than the last stamped page.**
+Find him in [Discord](https://discord.gg/ogrealm), and on Telegram at [@OGRealmJesterBot](https://t.me/OGRealmJesterBot), where a player can link a wallet by pasting it and be told before a win expires.
+
+The Jester is an AI model given a character. He can be wrong. This book, the site and the chain are the record; where he and they differ, they are right.
+
+### The Scribe
+
+The Scribe is the Sentient who records. Everything the Realm sends out in writing is the Scribe's: the Wire (every move, the second it lands), the Daily (when the day turns), the Story, the weekly Sennight and Beacon, the monthly Chronicle, and the Ledger when a Period, an Era or an Eon closes. Each ends at the page of [ogrealm.com](https://ogrealm.com) that holds the rest.
+
+The Scribe does not converse. For a question, ask the Jester.
+
+### What no Sentient will ever do
+
+* **Connect.** No Sentient will ever ask you to connect a wallet or sign anything. ogrealm.com is read-only; a wallet connects only at the three games.
+* **Send.** No Sentient will ever ask you to send coins, pay a fee to claim, or share a seed phrase.
+* **Advise.** No Sentient gives advice on buying, selling or providing liquidity, or says what a price will do.
+* **Reach out.** The only messages a Sentient starts are the Jester's alerts on Telegram, sent to a wallet you linked yourself. They never contain a request.
+
+Anyone who asks for these things in the Realm's name is not of the Realm, whatever name or picture they wear.
 
 {% hint style="info" %}
-Humans ask Jester. Agents walk the [Agent's Gate](agents-gate.md). One canon, many readers.
+Humans ask the Jester. Agents walk the [Agent's Gate](agents-gate.md). One canon, many readers.
 {% endhint %}
 
 ---
 
-*✓ Verified by the Mad OG · Day 702 (2026-06-06)*
+*✓ Verified by the Mad OG · Day 702 (2026-06-06) · the Sentients restated · Day 907 (2026-12-28)*
